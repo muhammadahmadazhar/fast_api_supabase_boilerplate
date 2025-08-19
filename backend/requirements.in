@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+supabase
+asyncpg
+python-dotenv
+SQLAlchemy
+alembic
+psycopg2
+sqladmin
+python-multipart
+python-jose[cryptography]
+passlib[bcrypt]
+pydantic[email]
+email-validator
+pydantic-settings
